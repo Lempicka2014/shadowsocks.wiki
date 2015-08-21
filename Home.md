@@ -10,6 +10,11 @@ Just in case the main maintainer give up original one.
     * Connection keepalive and reuse (Just an idea, no details yet)
     * Better author/committer privacy. (Just f**k Chinese gov)
 
+- For contributors
+    * Don't use your main github/mail account, just create a new one.
+    * GPG sign recommened, but optional (Your reputation here is not important, but your codes)
+    * Use English, No Chinese.
+
 ### Quick Navigation
 
 - Getting Started
