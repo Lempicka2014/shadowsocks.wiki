@@ -20,32 +20,32 @@ Just in case the main maintainer give up original one.
 - Getting Started
     * [Tutorial]
     * [中文教程][Chinese Readme]
-- [Ports and clients](https://github.com/neo-shadowsocks/shadowsocks/wiki/Ports-and-Clients)
-    * [Windows](https://github.com/neo-shadowsocks/shadowsocks/wiki/Ports-and-Clients#windows)
-    * [OS X](https://github.com/neo-shadowsocks/shadowsocks/wiki/Ports-and-Clients#os-x)
-    * [iOS](https://github.com/neo-shadowsocks/shadowsocks/wiki/Ports-and-Clients#ios)
-    * [Android](https://github.com/neo-shadowsocks/shadowsocks/wiki/Ports-and-Clients#android)
-    * [OpenWRT](https://github.com/neo-shadowsocks/shadowsocks/wiki/Ports-and-Clients#openwrt)
-- [Optimizing Shadowsocks](https://github.com/neo-shadowsocks/shadowsocks/wiki/Optimizing-Shadowsocks)
+- [Ports and clients](https://github.com/Lempicka2014/shadowsocks/wiki/Ports-and-Clients)
+    * [Windows](https://github.com/Lempicka2014/shadowsocks/wiki/Ports-and-Clients#windows)
+    * [OS X](https://github.com/Lempicka2014/shadowsocks/wiki/Ports-and-Clients#os-x)
+    * [iOS](https://github.com/Lempicka2014/shadowsocks/wiki/Ports-and-Clients#ios)
+    * [Android](https://github.com/Lempicka2014/shadowsocks/wiki/Ports-and-Clients#android)
+    * [OpenWRT](https://github.com/Lempicka2014/shadowsocks/wiki/Ports-and-Clients#openwrt)
+- [Optimizing Shadowsocks](https://github.com/Lempicka2014/shadowsocks/wiki/Optimizing-Shadowsocks)
 - Configuration
-    * [Configuration via Config File](https://github.com/neo-shadowsocks/shadowsocks/wiki/Configuration-via-Config-File)
+    * [Configuration via Config File](https://github.com/Lempicka2014/shadowsocks/wiki/Configuration-via-Config-File)
     * [Generate QR Code for Android or iOS Clients](https://github.com/clowwindy/shadowsocks/wiki/Generate-QR-Code-for-Android-or-iOS-Clients)
-    * [Configure Multiple Users](https://github.com/neo-shadowsocks/shadowsocks/wiki/Configure-Multiple-Users)
-    * [Encryption](https://github.com/neo-shadowsocks/shadowsocks/wiki/Encryption)
-    * [TCP Fast Open](https://github.com/neo-shadowsocks/shadowsocks/wiki/TCP-Fast-Open)
-    * [Using Workers](https://github.com/neo-shadowsocks/shadowsocks/wiki/Workers)
+    * [Configure Multiple Users](https://github.com/Lempicka2014/shadowsocks/wiki/Configure-Multiple-Users)
+    * [Encryption](https://github.com/Lempicka2014/shadowsocks/wiki/Encryption)
+    * [TCP Fast Open](https://github.com/Lempicka2014/shadowsocks/wiki/TCP-Fast-Open)
+    * [Using Workers](https://github.com/Lempicka2014/shadowsocks/wiki/Workers)
 - Advanced Features
-    * [Manage Multiple Users](https://github.com/neo-shadowsocks/shadowsocks/wiki/Manage-Multiple-Users)
-    * [Securing Public Server](https://github.com/neo-shadowsocks/shadowsocks/wiki/Securing-Public-Shadowsocks-Server)
-    * [Convert Shadowsocks into an HTTP proxy](https://github.com/neo-shadowsocks/shadowsocks/wiki/Convert-Shadowsocks-into-an-HTTP-proxy)
-    * [Using Shadowsocks with Command Line Tools](https://github.com/neo-shadowsocks/shadowsocks/wiki/Using-Shadowsocks-with-Command-Line-Tools)
-    * [Setup a Shadowsocks Relay](https://github.com/neo-shadowsocks/shadowsocks/wiki/Setup-a-Shadowsocks-relay)
-    * [Forcing Chrome to Use Socks5 Proxy](https://github.com/neo-shadowsocks/shadowsocks/wiki/Forcing-Chrome-to-Use-Socks5-Proxy)
-    * [OpenVPN over Shadowsocks](https://github.com/neo-shadowsocks/shadowsocks/wiki/Connect-to-OpenVPN-over-Shadowsocks)
-    * [Graceful shutdown and restart](https://github.com/neo-shadowsocks/shadowsocks/wiki/Graceful-shutdown-and-restart)
-    * [Change Server on the Fly](https://github.com/neo-shadowsocks/shadowsocks/wiki/Change-Server-on-the-Fly)
-    * [Ban Brute Force Crackers](https://github.com/neo-shadowsocks/shadowsocks/wiki/Ban-Brute-Force-Crackers)
-    * [Block Connection to localhost](https://github.com/neo-shadowsocks/shadowsocks/wiki/Block-Connection-to-localhost)
+    * [Manage Multiple Users](https://github.com/Lempicka2014/shadowsocks/wiki/Manage-Multiple-Users)
+    * [Securing Public Server](https://github.com/Lempicka2014/shadowsocks/wiki/Securing-Public-Shadowsocks-Server)
+    * [Convert Shadowsocks into an HTTP proxy](https://github.com/Lempicka2014/shadowsocks/wiki/Convert-Shadowsocks-into-an-HTTP-proxy)
+    * [Using Shadowsocks with Command Line Tools](https://github.com/Lempicka2014/shadowsocks/wiki/Using-Shadowsocks-with-Command-Line-Tools)
+    * [Setup a Shadowsocks Relay](https://github.com/Lempicka2014/shadowsocks/wiki/Setup-a-Shadowsocks-relay)
+    * [Forcing Chrome to Use Socks5 Proxy](https://github.com/Lempicka2014/shadowsocks/wiki/Forcing-Chrome-to-Use-Socks5-Proxy)
+    * [OpenVPN over Shadowsocks](https://github.com/Lempicka2014/shadowsocks/wiki/Connect-to-OpenVPN-over-Shadowsocks)
+    * [Graceful shutdown and restart](https://github.com/Lempicka2014/shadowsocks/wiki/Graceful-shutdown-and-restart)
+    * [Change Server on the Fly](https://github.com/Lempicka2014/shadowsocks/wiki/Change-Server-on-the-Fly)
+    * [Ban Brute Force Crackers](https://github.com/Lempicka2014/shadowsocks/wiki/Ban-Brute-Force-Crackers)
+    * [Block Connection to localhost](https://github.com/Lempicka2014/shadowsocks/wiki/Block-Connection-to-localhost)
 
 ### Latest Release
 
@@ -53,20 +53,20 @@ Just in case the main maintainer give up original one.
 
 ### Questions
 
-Make sure to read [Contribute to Shadowsocks](https://github.com/neo-shadowsocks/shadowsocks/blob/master/CONTRIBUTING.md) first before you submit issues or ask questions.
+Make sure to read [Contribute to Shadowsocks](https://github.com/Lempicka2014/shadowsocks/blob/master/CONTRIBUTING.md) first before you submit issues or ask questions.
 
 - [Troubleshooting]
 - [Mailing list]
 - [Issue Tracker]
 
 [Build Status]:     https://img.shields.io/travis/shadowsocks/shadowsocks/master.svg?style=flat
-[Chinese Readme]:   https://github.com/neo-shadowsocks/shadowsocks/wiki/Shadowsocks-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E
-[Issue Tracker]:    https://github.com/neo-shadowsocks/shadowsocks/issues?state=open
+[Chinese Readme]:   https://github.com/Lempicka2014/shadowsocks/wiki/Shadowsocks-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E
+[Issue Tracker]:    https://github.com/Lempicka2014/shadowsocks/issues?state=open
 [Mailing list]:     http://groups.google.com/group/shadowsocks
 [PyPI]:             https://pypi.python.org/pypi/shadowsocks
 [PyPI version]:     https://img.shields.io/pypi/v/shadowsocks.svg?style=flat
-[Tutorial]:           https://github.com/neo-shadowsocks/shadowsocks/blob/master/README.md
-[Supervisor]:       https://github.com/neo-shadowsocks/shadowsocks/wiki/Configure-Shadowsocks-with-Supervisor
-[TCP_FASTOPEN]:     https://github.com/neo-shadowsocks/shadowsocks/wiki/TCP-Fast-Open
+[Tutorial]:           https://github.com/Lempicka2014/shadowsocks/blob/master/README.md
+[Supervisor]:       https://github.com/Lempicka2014/shadowsocks/wiki/Configure-Shadowsocks-with-Supervisor
+[TCP_FASTOPEN]:     https://github.com/Lempicka2014/shadowsocks/wiki/TCP-Fast-Open
 [Travis CI]:        https://travis-ci.org/shadowsocks/shadowsocks
-[Troubleshooting]:  https://github.com/neo-shadowsocks/shadowsocks/wiki/Troubleshooting
+[Troubleshooting]:  https://github.com/Lempicka2014/shadowsocks/wiki/Troubleshooting
